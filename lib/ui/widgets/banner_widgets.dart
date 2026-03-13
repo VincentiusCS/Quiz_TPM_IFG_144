@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../styles/app_colors.dart';
+import '../aboutus_screen.dart';
 
 class BannerWidget extends StatelessWidget {
   final String username;
@@ -78,7 +79,7 @@ class BannerWidget extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text(
-                  'Hai $username! Selamat datang di MBG Merchant',
+                  'Selamat Datang, $username!',
                   style: const TextStyle(
                     color: Colors.white,
                     fontSize: 22,
@@ -86,12 +87,20 @@ class BannerWidget extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 6),
-                const Text(
-                  'Pilih Racun mu',
-                  style: TextStyle(
-                    color: Colors.white,
-                    fontSize: 14,
-                    fontWeight: FontWeight.w400,
+                GestureDetector(
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const AboutUsScreen()),
+                  ),
+                  child: const Text(
+                    'Tentang Kami',
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 14,
+                      fontWeight: FontWeight.w400,
+                      decoration: TextDecoration.underline,
+                      decorationColor: Colors.white,
+                    ),
                   ),
                 ),
                 const SizedBox(height: 16),

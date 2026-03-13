@@ -15,37 +15,37 @@ class HomeScreen extends StatelessWidget {
     MenuItem(
       nama: 'Nasi Goreng',
       harga: 15000,
-      imagePath: 'assets/images/menu/nasi_goreng.png',
+      imagePath: 'assets/images/menu/piring.jfif',
       deskripsi: 'Nasi goreng spesial',
     ),
     MenuItem(
       nama: 'Mie Ayam',
       harga: 12000,
-      imagePath: 'assets/images/menu/mie_ayam.png',
+      imagePath: 'assets/images/menu/piring.jfif',
       deskripsi: 'Mie ayam bakso',
     ),
     MenuItem(
       nama: 'Sate Ayam',
       harga: 20000,
-      imagePath: 'assets/images/menu/sate_ayam.png',
+      imagePath: 'assets/images/menu/piring.jfif',
       deskripsi: 'Sate 10 tusuk',
     ),
     MenuItem(
       nama: 'Bakso',
       harga: 10000,
-      imagePath: 'assets/images/menu/bakso.png',
+      imagePath: 'assets/images/menu/piring.jfif',
       deskripsi: 'Bakso urat kenyal',
     ),
     MenuItem(
       nama: 'Soto Ayam',
       harga: 13000,
-      imagePath: 'assets/images/menu/soto_ayam.png',
+      imagePath: 'assets/images/menu/piring.jfif',
       deskripsi: 'Soto kuah bening',
     ),
     MenuItem(
       nama: 'Gado-Gado',
-      harga: 11000,
-      imagePath: 'assets/images/menu/gado_gado.png',
+      harga: 14000,
+      imagePath: 'assets/images/menu/piring.jfif',
       deskripsi: 'Sayur + bumbu kacang',
     ),
   ];
@@ -102,21 +102,17 @@ class HomeScreen extends StatelessWidget {
             Container(
               width: 36,
               height: 36,
-              decoration: BoxDecoration(
-                gradient: const LinearGradient(
-                  colors: [AppColors.primary, AppColors.primaryDark],
+                child: ClipRRect(
+                borderRadius: BorderRadius.circular(16),
+                  child: Image.asset(
+                    'assets/images/upnLogo.png',
+                    fit: BoxFit.cover,
+                  ),
                 ),
-                borderRadius: BorderRadius.circular(10),
-              ),
-              child: const Icon(
-                Icons.restaurant_menu,
-                color: Colors.white,
-                size: 18,
-              ),
             ),
             const SizedBox(width: 10),
             const Text(
-              'MBG Merchant',
+              'Kantin UPN',
               style: TextStyle(
                 color: AppColors.textDark,
                 fontWeight: FontWeight.w800,
